@@ -54,7 +54,7 @@ const migrateStoredTeams = () => {
           brandColor: '#2563EB',
           accentColor: '#EFF6FF',
           logoText: 'EASY METHOD ENGLISH',
-          contactPhone: '0741488108',
+          contactPhone: '0741489276',
           address: 'NO 287/2/2, HAVELOCK ROAD, COLOMBO - 06',
         };
       }
